@@ -1,6 +1,6 @@
 # Core contributors
 
-* Florent Biville ([@fbiville](https://github.com/fbiville))
+* Florent Biville (Liquigraph creator) ([@fbiville](https://github.com/fbiville))
 * Frank Pavageau ([@fpavageau](https://github.com/fpavageau))
 
 # Regular contributors
