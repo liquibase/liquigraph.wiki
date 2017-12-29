@@ -19,4 +19,7 @@ Make sure your OSSRH JIRA account is properly set up in `~/.m2/settings.xml` (se
 Just run:
 1. `mvn release:prepare -Prelease-sign-artifacts` (SCM label is `liquigraph-$VERSION` **NOT the default one!**) and 
 1. `mvn release:perform -Prelease-sign-artifacts`
-1. then go to https://oss.sonatype.org/ and validate the release
+1. then go to https://oss.sonatype.org/ and validate the release:
+     * go to staging repositories and locate Liquigraph
+     * inspect and close the release
+     * then release it!
