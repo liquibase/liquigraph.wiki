@@ -27,5 +27,5 @@ Just run:
 ## Next steps
 
 * Edit the release notes
-* Update the online documentation
+* Update the online documentation (including the Maven plugin sections!)
 * Update the Homebrew recipe (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
