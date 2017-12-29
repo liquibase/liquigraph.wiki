@@ -1,0 +1,21 @@
+# Releasing Liquigraph
+
+## Prerequisites
+
+### GPG
+
+#### Setup
+Follow this [tutorial](http://central.sonatype.org/pages/working-with-pgp-signatures.html#generating-a-key-pair).
+
+#### Troubleshooting
+ * `No route to host`: probably an IPv6 issue. List available servers with `gpg-connect-agent --dirmngr 'keyserver --hosttable'` and pick one with IPv4.
+ * `Inappropriate ioctl for device`: `GPG_TTY=$(tty); export GPG_TTY` does the trick (source https://github.com/pstadler/keybase-gpg-github/issues/11).
+
+### SSH
+Make sure you created an SSH key and added it to your Github account (see https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
+
+### OSSRH/Maven settings
+Make sure your OSSRH JIRA account is properly set up in `~/.m2/settings.xml` (see https://github.com/liquigraph/liquigraph/blob/master/deploy-settings.xml).
+
+## Release
+Just run `mvn release:prepare -Prelease-sign-artifacts` and `mvn release:perform -Prelease-sign-artifacts`.
