@@ -23,3 +23,9 @@ Just run:
      * go to staging repositories and locate Liquigraph
      * inspect and close the release
      * then release it!
+
+## Next steps
+
+* Edit the release notes
+* Update the online documentation
+* Update the Homebrew recipe
