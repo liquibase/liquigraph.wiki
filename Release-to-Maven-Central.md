@@ -1,5 +1,3 @@
-# Releasing Liquigraph
-
 ## Prerequisites
 
 ### GPG
@@ -18,4 +16,7 @@ Make sure you created an SSH key and added it to your Github account (see https:
 Make sure your OSSRH JIRA account is properly set up in `~/.m2/settings.xml` (see https://github.com/liquigraph/liquigraph/blob/master/deploy-settings.xml).
 
 ## Release
-Just run `mvn release:prepare -Prelease-sign-artifacts` and `mvn release:perform -Prelease-sign-artifacts`.
+Just run:
+1. `mvn release:prepare -Prelease-sign-artifacts` (SCM label is `liquigraph-$VERSION` **NOT the default one!**) and 
+1. `mvn release:perform -Prelease-sign-artifacts`
+1. then go to https://oss.sonatype.org/ and validate the release
