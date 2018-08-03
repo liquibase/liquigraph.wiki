@@ -36,5 +36,7 @@ Just run:
 ## Next steps
 
 * Edit the release notes (check previous examples for some kind of consistency)
-* Update the online documentation (including the Maven plugin sections -- see above!)
+* Update the online documentation
+    ** do not forget to update the maven plugin pages
+    ** if the schema has changed, do not forget to add the new version and update the examples
 * Update the Homebrew recipes (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
