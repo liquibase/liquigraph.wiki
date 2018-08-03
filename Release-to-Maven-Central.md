@@ -16,6 +16,15 @@ Make sure you created an SSH key and added it to your Github account (see https:
 Make sure your OSSRH JIRA account is properly set up in `~/.m2/settings.xml` (see https://github.com/liquigraph/liquigraph/blob/master/deploy-settings.xml).
 
 ## Release
+
+### First steps
+
+Generate the maven plugin site (see the Zsh script in `liquigraph-maven-plugin`).
+This script assumes the project is at version XXX-SNAPSHOT and XXX is about to be released.
+
+Once executed, update the Github pages repository (`liquigraph.github.io`) with `liquigraph-maven-plugin/target/site` (this last step can be done after the release if you move the site folder into some location outside the project tree).
+
+### Release it!
 Just run:
 1. `mvn release:prepare -Prelease-sign-artifacts` (SCM label is `liquigraph-$VERSION` **NOT the default one!**) and 
 1. `mvn release:perform -Prelease-sign-artifacts`
@@ -26,6 +35,6 @@ Just run:
 
 ## Next steps
 
-* Edit the release notes
-* Update the online documentation (including the Maven plugin sections!)
-* Update the Homebrew recipe (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
+* Edit the release notes (check previous examples for some kind of consistency)
+* Update the online documentation (including the Maven plugin sections -- see above!)
+* Update the Homebrew recipes (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
