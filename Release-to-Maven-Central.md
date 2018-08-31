@@ -26,17 +26,17 @@ Once executed, update the Github pages repository (`liquigraph.github.io`) with 
 
 ### Release it!
 Just run:
-1. `mvn release:prepare -Prelease-sign-artifacts` (SCM label is `liquigraph-$VERSION` **NOT the default one!**) and 
+1. `mvn release:prepare -Prelease-sign-artifacts` (SCM label is `liquigraph-$VERSION`, which should be automatically set) and 
 1. `mvn release:perform -Prelease-sign-artifacts`
 1. then go to https://oss.sonatype.org/ and validate the release:
      * go to staging repositories and locate Liquigraph
-     * inspect and close the release
+     * verify that all the artifacts are present and close the release
      * then release it!
 
 ## Next steps
 
 * Edit the release notes (check previous examples for some kind of consistency)
 * Update the online documentation
-    ** do not forget to update the maven plugin pages
-    ** if the schema has changed, do not forget to add the new version and update the examples
+    * do not forget to update the maven plugin pages
+    * if the schema has changed, do not forget to add the new version and update the examples
 * Update the Homebrew recipes (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
