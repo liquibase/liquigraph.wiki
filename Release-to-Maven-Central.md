@@ -6,7 +6,7 @@
 Follow this [tutorial](http://central.sonatype.org/pages/working-with-pgp-signatures.html#generating-a-key-pair).
 
 #### Troubleshooting
- * `No route to host`: probably an IPv6 issue. List available servers with `gpg-connect-agent --dirmngr 'keyserver --hosttable'` and pick one with IPv4.
+ * `No route to host`: probably an IPv6 issue. List available servers with `gpg-connect-agent --dirmngr 'keyserver --hosttable'` and pick one with IPv4, or use [ipv4.pool.sks-keyservers.net](https://sks-keyservers.net/overview-of-pools.php).
  * `Inappropriate ioctl for device`: `GPG_TTY=$(tty); export GPG_TTY` does the trick (source https://github.com/pstadler/keybase-gpg-github/issues/11).
 
 ### SSH
