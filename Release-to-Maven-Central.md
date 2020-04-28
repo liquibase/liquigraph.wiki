@@ -40,4 +40,4 @@ Just run:
     * do not forget to update the maven plugin pages
     * if the schema has changed, do not forget to add the new version and update the examples
 * Update the Homebrew recipes (both in https://github.com/Homebrew/homebrew-core and https://github.com/liquigraph/homebrew-liquigraph)
-* Announce on Twitter, slack.neo4j.com and https://community.neo4j.com/
+* Announce on Twitter, slack.neo4j.com (#using-liquigraph- and #share-your-project) and https://community.neo4j.com/
