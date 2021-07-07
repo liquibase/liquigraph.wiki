@@ -8,6 +8,7 @@ Follow this [tutorial](http://central.sonatype.org/pages/working-with-pgp-signat
 #### Troubleshooting
  * `No route to host`: probably an IPv6 issue. List available servers with `gpg-connect-agent --dirmngr 'keyserver --hosttable'` and pick one with IPv4, or use [ipv4.pool.sks-keyservers.net](https://sks-keyservers.net/overview-of-pools.php).
  * `Inappropriate ioctl for device`: `GPG_TTY=$(tty); export GPG_TTY` does the trick (source https://github.com/pstadler/keybase-gpg-github/issues/11).
+ * if you have multiple set up keys, make sure to (at least temporarily) define the one needed for the release as the default key, as documented [here](https://unix.stackexchange.com/a/339083/90672)
 
 ### SSH
 Make sure you created an SSH key and added it to your Github account (see https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
